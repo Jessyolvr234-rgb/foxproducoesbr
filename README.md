@@ -50,25 +50,6 @@ FOX-PRODUCOES/
 │
 └── js/
     └── script.js
-```
-
-## 💻 Como executar o projeto
-
-1. Clone o repositório:
-
-```bash
-git clone URL_DO_REPOSITORIO
-```
-
-2. Entre na pasta:
-
-```bash
-cd FOX-PRODUCOES
-```
-
-3. Abra o projeto no Visual Studio Code.
-
-4. Execute o arquivo `index.html` utilizando a extensão Live Server.
 
 ## 📱 Responsividade
 
