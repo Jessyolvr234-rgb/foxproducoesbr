@@ -1,40 +1,58 @@
 # 🦊 FOX Produções BR
 
-Site institucional da **FOX Produções BR**, desenvolvido para apresentar os serviços, fortalecer a presença digital da marca e conectar a empresa a novos clientes.
+<p align="center">
+  Criatividade, tecnologia e estratégia em movimento.
+</p>
 
-O projeto reúne uma identidade visual moderna e sofisticada, com predominância de preto e dourado, animações interativas e uma experiência responsiva para diferentes dispositivos.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP">
+</p>
 
-## ✨ Sobre o projeto
+---
 
-A FOX Produções BR atua nas áreas de produção de conteúdo digital, tecnologia, desenvolvimento web e marketing digital.
+## 📌 Sobre o projeto
 
-O site foi desenvolvido para apresentar os serviços da empresa de maneira profissional, destacar seus trabalhos e facilitar o contato com potenciais clientes.
+O **FOX Produções BR** é um site institucional desenvolvido para apresentar os serviços da empresa, fortalecer sua presença digital e conectar a marca a novos clientes.
 
-## 🚀 Serviços apresentados
+O projeto conta com uma identidade visual moderna e sofisticada, combinando tons de preto e dourado, animações interativas e uma navegação intuitiva.
 
-- **Storymaker:** produção de conteúdo mobile-first para redes sociais, eventos, bastidores, Reels e Stories.
-- **Tecnologia:** desenvolvimento de sites, landing pages, sistemas e experiências digitais.
-- **Marketing:** comunicação visual, identidade de marca, criação de conteúdo e estratégia digital.
-- **Tráfego pago:** campanhas digitais, anúncios e estratégias de performance.
+## 💼 Nossos serviços
 
-## 🎨 Identidade visual
+| Serviço | Descrição |
+|---|---|
+| 🎥 **Storymaker** | Produção de conteúdo mobile para redes sociais, eventos, Reels e Stories. |
+| 💻 **Tecnologia** | Desenvolvimento de sites, landing pages e sistemas digitais. |
+| 🎨 **Marketing** | Identidade visual, criação de conteúdo e estratégia digital. |
+| 📈 **Tráfego pago** | Campanhas de anúncios e estratégias de performance. |
 
-- Design moderno e minimalista.
-- Paleta de cores preta e dourada.
-- Tipografia elegante.
-- Animações e transições suaves.
-- Elementos visuais interativos.
-- Layout adaptável para celulares, tablets e computadores.
+## ✨ Funcionalidades
 
-## 🛠️ Tecnologias utilizadas
+- Apresentação institucional da FOX Produções BR.
+- Seção de serviços.
+- Apresentação de projetos e trabalhos realizados.
+- Galeria de fotografias.
+- Animações e transições interativas.
+- Texto dinâmico com efeito de digitação.
+- Navegação responsiva.
+- Integração com WhatsApp e Instagram.
 
-- HTML5
-- CSS3
-- JavaScript
-- GSAP
-- ScrollTrigger
+## 🛠️ Tecnologias
 
-## 📁 Estrutura do projeto
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML5, CSS3 e JavaScript">
+  <img src="https://img.shields.io/badge/GSAP-Animations-88CE02?style=flat-square" alt="GSAP">
+</p>
+
+- **HTML5:** estruturação do conteúdo.
+- **CSS3:** estilização, layout e responsividade.
+- **JavaScript:** interatividade e funcionalidades.
+- **GSAP:** animações e efeitos visuais.
+- **ScrollTrigger:** animações acionadas durante a rolagem.
+
+## 📂 Estrutura do projeto
 
 ```text
 FOX-PRODUCOES/
@@ -50,15 +68,30 @@ FOX-PRODUCOES/
 │
 └── js/
     └── script.js
+```
 
 ## 📱 Responsividade
 
-O projeto foi pensado para oferecer uma experiência consistente em diferentes tamanhos de tela, priorizando a navegação mobile e a facilidade de acesso às informações.
+O site foi desenvolvido com abordagem *mobile-first*, adaptando sua interface para:
 
-## 🎯 Objetivo
+- 📱 Smartphones.
+- 📲 Tablets.
+- 💻 Notebooks.
+- 🖥️ Desktops.
 
-Desenvolver uma presença digital profissional para a FOX Produções BR, valorizando seus serviços, apresentando seus trabalhos e criando novas oportunidades de negócios.
+O objetivo é proporcionar uma experiência consistente, com navegação intuitiva e boa apresentação visual em diferentes resoluções.
+
+## 🎯 Objetivo do projeto
+
+Construir uma presença digital profissional para a FOX Produções BR, valorizando seus serviços, apresentando seus trabalhos e criando novas oportunidades de negócios.
+
+
 
 ---
 
-**FOX Produções BR** — Criatividade, tecnologia e estratégia em movimento. 🦊
+
+<h3 align="center">FOX Produções BR 🦊</h3>
+
+<p align="center">
+  Criatividade, tecnologia e estratégia em movimento.
+</p>
