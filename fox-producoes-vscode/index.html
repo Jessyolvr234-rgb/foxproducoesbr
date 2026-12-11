@@ -1,0 +1,1295 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+
+    <meta
+        name="description"
+        content="FOX Produções BR — Storymaker, tecnologia, marketing digital e tráfego pago. Criatividade e estratégia para marcas que querem crescer."
+    >
+
+    <meta name="author" content="FOX Produções BR">
+    <meta name="robots" content="index, follow">
+
+    <title>FOX Produções BR | Criatividade, Tecnologia e Estratégia</title>
+
+    <link rel="icon" href="assets/fox-simbolo-novo.png">
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- GSAP -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
+
+    <!-- JAVASCRIPT PRINCIPAL -->
+    <!-- O script.js controla todas as animações, inclusive o texto dinâmico -->
+   <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ==========================================
+         LOADER
+    =========================================== -->
+
+    <div class="page-loader" aria-hidden="true">
+
+        <div class="loader-content">
+
+            <img src="assets/fox-simbolo-novo.png" alt="">
+
+            <span>FOX PRODUÇÕES BR</span>
+
+            <div class="loader-line">
+                <span></span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==========================================
+         ELEMENTOS DE FUNDO
+    =========================================== -->
+
+    <div class="ambient-light ambient-light-one" aria-hidden="true"></div>
+    <div class="ambient-light ambient-light-two" aria-hidden="true"></div>
+    <div class="page-grain" aria-hidden="true"></div>
+
+
+    <!-- ==========================================
+         HEADER
+    =========================================== -->
+
+    <header class="header" id="topo">
+
+        <div class="container nav">
+
+            <a
+                class="brand"
+                href="#inicio"
+                aria-label="FOX Produções, início"
+            >
+                <img
+                    src="assets/fox-logo-nova.png"
+                    alt="FOX Produções"
+                >
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="navLinks"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav
+                class="nav-links"
+                id="navLinks"
+                aria-label="Navegação principal"
+            >
+
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre nós</a>
+                <a href="#projetos">Portfólio</a>
+                <a href="#contato">Contato</a>
+
+                <a
+                    class="nav-cta"
+                    href="https://wa.me/5583998354850"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Solicitar orçamento
+                    <span>↗</span>
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- ======================================
+             HERO
+        ======================================= -->
+
+        <section class="hero" id="inicio">
+
+            <div
+                class="hero-orbit hero-orbit-one"
+                aria-hidden="true"
+            ></div>
+
+            <div
+                class="hero-orbit hero-orbit-two"
+                aria-hidden="true"
+            ></div>
+
+            <div class="container hero-content">
+
+                <div class="hero-copy">
+
+                    <!-- TEXTO SUPERIOR DINÂMICO -->
+
+                    <p
+                        class="eyebrow hero-eyebrow"
+                        aria-label="FOX Produções"
+                    >
+
+                        <span class="eyebrow-label">
+                            FOX PRODUÇÕES
+                        </span>
+
+                        <span
+                            class="eyebrow-separator"
+                            aria-hidden="true"
+                        >
+                            /
+                        </span>
+
+                        <span
+                            class="dynamic-text"
+                            id="dynamicText"
+                            aria-hidden="true"
+                        >Storymaker e conteúdo</span>
+
+                        <span
+                            class="typing-cursor"
+                            aria-hidden="true"
+                        >|</span>
+
+                    </p>
+
+
+                    <!-- TÍTULO PRINCIPAL -->
+
+                    <h1
+                        id="heroTitle"
+                        aria-label="Ideias que ganham forma, presença e movimento."
+                    >
+
+                        <span id="heroPrefix"></span>
+
+                        <em id="heroHighlight"></em>
+
+                        <span id="heroSuffix"></span>
+
+                    </h1>
+
+
+                    <!-- DESCRIÇÃO -->
+
+                    <p class="hero-description">
+                        A FOX Produções conecta conteúdo, comunicação
+                        e tecnologia para fortalecer marcas, criar
+                        experiências digitais e transformar ideias
+                        em projetos que geram presença e conexão.
+                    </p>
+
+
+                    <!-- BOTÕES -->
+
+                    <div class="hero-actions">
+
+                        <a
+                            class="btn btn-gold magnetic-btn"
+                            href="https://wa.me/5583998354850"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <span>Vamos conversar</span>
+                            <span class="btn-arrow">↗</span>
+                        </a>
+
+                        <a
+                            class="btn btn-outline"
+                            href="#servicos"
+                        >
+                            Conheça nossos serviços
+                            <span class="btn-arrow">↓</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- ASSINATURA VISUAL -->
+
+                <div
+                    class="hero-signature"
+                    aria-hidden="true"
+                >
+                    <span class="signature-line"></span>
+                    <span>IDEIAS EM MOVIMENTO</span>
+                </div>
+
+
+                <!-- INDICADOR DE ROLAGEM -->
+
+                <a
+                    href="#servicos"
+                    class="scroll-indicator"
+                    aria-label="Rolar para conhecer os serviços"
+                >
+                    <span>ROLE PARA DESCOBRIR</span>
+                    <span class="scroll-indicator-line"></span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             SERVIÇOS
+        ======================================= -->
+
+        <section
+            class="section services-section"
+            id="servicos"
+        >
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        O QUE FAZEMOS
+                    </p>
+
+                    <h2>
+                        Soluções que conectam
+                        <span class="text-gradient">
+                            ideias ao digital.
+                        </span>
+                    </h2>
+
+                    <p>
+                        Quatro frentes de atuação que trabalham juntas
+                        para construir presença, fortalecer marcas
+                        e impulsionar projetos.
+                    </p>
+
+                </div>
+
+
+                <div class="service-grid">
+
+                    <!-- SERVIÇO 01: STORYMAKER -->
+
+                    <article class="service-card" data-card>
+
+                        <div class="card-top">
+                            <span class="card-number">
+                                01 / STORYMAKER
+                            </span>
+
+                            
+                        </div>
+
+                        <figure
+                            class="service-photo"
+                            data-photo-slideshow
+                            role="group"
+                            aria-label="Fotos da equipe de Storymaker"
+                        >
+                            <img
+                                class="is-active"
+                                src="assets/storymaker-homem.png"
+                                alt="Storymaker da equipe FOX gravando conteúdo com celular e iluminação"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                            <img
+                                src="assets/storymaker-mulher.png"
+                                alt="Storymaker da equipe FOX segurando um celular"
+                                aria-hidden="true"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </figure>
+
+                        <h3>Conteúdo que aproxima.</h3>
+
+                        <p>
+                            Produção de conteúdo mobile-first para
+                            redes sociais, eventos e marcas.
+                            Registros espontâneos, bastidores
+                            e vídeos que contam histórias.
+                        </p>
+
+                        <div class="tags">
+                            <span>Storymaker</span>
+                            <span>Reels e Stories</span>
+                            <span>Eventos</span>
+                            <span>Edição</span>
+                        </div>
+
+                        <span class="card-index">01</span>
+
+                    </article>
+
+
+                    <!-- SERVIÇO 02: TECNOLOGIA -->
+
+                    <article class="service-card" data-card>
+
+                        <div class="card-top">
+                            <span class="card-number">
+                                02 / TECNOLOGIA
+                            </span>
+
+                           
+                        </div>
+
+                        <figure class="service-photo">
+                            <img
+                                src="assets/servico-tecnologia.png"
+                                alt="Notebook aberto em uma mesa de trabalho, representando o serviço de tecnologia"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </figure>
+
+                        <h3>Soluções que funcionam.</h3>
+
+                        <p>
+                            Desenvolvimento de experiências digitais,
+                            plataformas e ferramentas pensadas para
+                            facilitar processos e conectar pessoas.
+                        </p>
+
+                        <div class="tags">
+                            <span>Sites</span>
+                            <span>Landing pages</span>
+                            <span>Sistemas</span>
+                            <span>Experiências digitais</span>
+                        </div>
+
+                        <span class="card-index">02</span>
+
+                    </article>
+
+
+                    <!-- SERVIÇO 03: MARKETING -->
+
+                    <article class="service-card" data-card>
+
+                        <div class="card-top">
+                            <span class="card-number">
+                                03 / MARKETING
+                            </span>
+
+                            
+                        </div>
+
+                        <figure
+                            class="service-photo"
+                            data-photo-slideshow
+                            role="group"
+                            aria-label="Projetos de identidade visual"
+                        >
+                            <img
+                                class="is-active"
+                                src="assets/servico-marketing.png"
+                                alt="Apresentação de identidade visual, cores e tipografia de uma marca"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                            <img
+                                src="assets/servico-marketing-identidade-2.png"
+                                alt="Identidade visual de uma marca com paleta de cores, tipografia e moodboards"
+                                aria-hidden="true"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </figure>
+
+                        <h3>Marcas com identidade.</h3>
+
+                        <p>
+                            Comunicação visual e estratégia de conteúdo
+                            para construir posicionamento, consistência
+                            e reconhecimento no ambiente digital.
+                        </p>
+
+                        <div class="tags">
+                            <span>Design</span>
+                            <span>Identidade visual</span>
+                            <span>Redes sociais</span>
+                            <span>Estratégia</span>
+                        </div>
+
+                        <span class="card-index">03</span>
+
+                    </article>
+
+
+                    <!-- SERVIÇO 04: TRÁFEGO PAGO -->
+
+                    <article class="service-card" data-card>
+
+                        <div class="card-top">
+                            <span class="card-number">
+                                04 / TRÁFEGO PAGO
+                            </span>
+
+                            
+                        </div>
+
+                        <figure class="service-photo">
+                            <img
+                                src="assets/servico-trafego-pago.png"
+                                alt="Notebook em uma mesa diante do mar, representando campanhas digitais"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </figure>
+
+                        <h3>Resultados em movimento.</h3>
+
+                        <p>
+                            Campanhas digitais planejadas para ampliar
+                            o alcance, atrair públicos estratégicos e
+                            potencializar oportunidades de negócio.
+                        </p>
+
+                        <div class="tags">
+                            <span>Tráfego pago</span>
+                            <span>Campanhas</span>
+                            <span>Anúncios</span>
+                            <span>Performance</span>
+                        </div>
+
+                        <span class="card-index">04</span>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             SOBRE A FOX
+        ======================================= -->
+
+        <section
+            class="about-section"
+            id="sobre"
+        >
+
+            <div class="container about-grid">
+
+                <!-- IDENTIDADE VISUAL -->
+
+                <div class="about-visual">
+
+                    <div
+                        class="about-visual-frame"
+                        data-tilt-card
+                        tabindex="0"
+                        role="group"
+                        aria-label="Símbolo 3D da FOX. Arraste com o mouse ou toque para girar; use as setas do teclado."
+                        aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Home"
+                    >
+
+                        <div class="about-visual-glow"></div>
+
+                        <div class="about-logo-depth">
+                            <img
+                                class="about-logo"
+                                src="assets/fox-simbolo-novo.png"
+                                alt=""
+                            >
+                        </div>
+
+                        <span class="about-orbit about-orbit-a"></span>
+                        <span class="about-orbit about-orbit-b"></span>
+
+                        <span class="about-visual-caption">
+                            FOX PRODUÇÕES BR · ARRASTE PARA GIRAR
+                        </span>
+
+                    </div>
+
+                    <div class="about-stamp">
+                        <span>CRIATIVIDADE</span>
+                        <span>EM MOVIMENTO</span>
+                    </div>
+
+                </div>
+
+
+                <!-- TEXTO INSTITUCIONAL -->
+
+                <div class="about-copy">
+
+                    <p class="eyebrow">
+                        QUEM SOMOS
+                        
+                    </p>
+
+                    <h2>
+                        Mais do que criar.
+                        <span class="text-gradient">
+                            Conectamos possibilidades.
+                        </span>
+                    </h2>
+
+                    <p>
+                        A FOX Produções é uma marca que une criatividade,
+                        comunicação e tecnologia para desenvolver soluções
+                        alinhadas aos objetivos de cada projeto.
+                    </p>
+
+                    <p>
+                        Atuamos com produção de conteúdo no formato
+                        Storymaker, desenvolvimento digital, marketing
+                        e tráfego pago. Cada frente contribui para
+                        construir experiências e fortalecer a presença
+                        de marcas no ambiente digital.
+                    </p>
+
+                    <p>
+                        Nosso propósito é transformar ideias em entregas
+                        criativas, estratégicas e funcionais.
+                    </p>
+
+                    <a
+                        class="text-link"
+                        href="#contato"
+                    >
+                        Conheça a FOX de perto
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             PORTFÓLIO
+        ======================================= -->
+
+        <section
+            class="section portfolio-section"
+            id="projetos"
+        >
+
+            <div class="container">
+
+                <div class="section-heading portfolio-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            NOSSO PORTFÓLIO
+                            <span> — PROJETOS</span>
+                        </p>
+
+                        <h2>
+                            Ideias que saem
+                            <span class="text-gradient">
+                                do papel.
+                            </span>
+                        </h2>
+
+                    </div>
+
+                    <div class="portfolio-heading-aside">
+                        <p>
+                            Projetos e experiências que representam
+                            diferentes possibilidades de criação,
+                            comunicação e tecnologia.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="project-grid">
+
+                    <!-- PROJETO 01 -->
+
+                    <article class="project-card storymaker-card" data-card>
+
+                        <figure
+                            class="project-image project-media-gallery"
+                            data-media-carousel
+                            aria-label="Vídeos de Storymaker e eventos da FOX"
+                        >
+
+                            <div class="project-media-stage">
+
+                                <span class="project-media-label">
+                                    STORYMAKER / EVENTOS
+                                </span>
+
+                                <div
+                                    class="project-media-backdrop"
+                                    data-gallery-backdrop
+                                    aria-hidden="true"
+                                ></div>
+
+                                <video
+                                    class="project-media-slide is-active"
+                                    data-gallery-slide
+                                    aria-label="Vídeo 1 de Storymaker e eventos"
+                                    controls
+                                    muted
+                                    playsinline
+                                    preload="none"
+                                >
+                                    <source
+                                        src="assets/storymaker-evento-01.mp4"
+                                        type="video/mp4"
+                                    >
+                                    Seu navegador não consegue reproduzir este vídeo.
+                                </video>
+
+                                <video
+                                    class="project-media-slide"
+                                    data-gallery-slide
+                                    aria-label="Vídeo 2 de Storymaker e eventos"
+                                    aria-hidden="true"
+                                    controls
+                                    muted
+                                    playsinline
+                                    preload="none"
+                                >
+                                    <source
+                                        src="assets/storymaker-evento-02.mp4"
+                                        type="video/mp4"
+                                    >
+                                    Seu navegador não consegue reproduzir este vídeo.
+                                </video>
+
+                                <video
+                                    class="project-media-slide"
+                                    data-gallery-slide
+                                    aria-label="Vídeo 3 de Storymaker e eventos"
+                                    aria-hidden="true"
+                                    controls
+                                    muted
+                                    playsinline
+                                    preload="none"
+                                >
+                                    <source
+                                        src="assets/storymaker-evento-03.mp4"
+                                        type="video/mp4"
+                                    >
+                                    Seu navegador não consegue reproduzir este vídeo.
+                                </video>
+
+                                <p
+                                    class="project-media-message"
+                                    data-gallery-message
+                                    aria-live="polite"
+                                    hidden
+                                ></p>
+
+                            </div>
+
+                            <div class="project-media-controls">
+
+                                <button
+                                    class="project-media-control"
+                                    type="button"
+                                    data-gallery-previous
+                                    aria-label="Vídeo anterior"
+                                >
+                                    ←
+                                </button>
+
+                                <span
+                                    class="project-media-counter"
+                                    data-gallery-counter
+                                >
+                                    1 / 3
+                                </span>
+
+                                <button
+                                    class="project-media-control"
+                                    type="button"
+                                    data-gallery-next
+                                    aria-label="Próximo vídeo"
+                                >
+                                    →
+                                </button>
+
+                            </div>
+
+                        </figure>
+
+                        <div class="project-info">
+
+                            <div class="project-meta">
+                                <span class="project-category">
+                                    STORYMAKER
+                                </span>
+
+                                <span>01</span>
+                            </div>
+
+                            <h3>Produções e eventos</h3>
+
+                            <p>
+                                Conteúdos dinâmicos, bastidores e registros
+                                de experiências para redes sociais.
+                            </p>
+
+                            <div class="project-contact-links">
+                                <a
+                                    class="project-action-link project-instagram-link"
+                                    href="https://www.instagram.com/foxproducoesbr?jplx=NHh0ZzQ4b25wenc2&amp;utm_source=qr"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Instagram
+                                    <span aria-hidden="true">↗</span>
+                                </a>
+                                <a
+                                    class="project-action-link project-whatsapp-link"
+                                    href="https://wa.me/5583998354850"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Pedir orçamento
+                                    <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJETO 02 -->
+
+                    <article class="project-card" data-card>
+
+                        <div class="project-image project-site-preview">
+                            <iframe
+                                src="https://landing-page-thaina-farias.vercel.app/"
+                                title="Prévia da landing page de Thainá Farias"
+                                loading="lazy"
+                                referrerpolicy="no-referrer"
+                            ></iframe>
+                        </div>
+
+                        <div class="project-info">
+
+                            <div class="project-meta">
+                                <span class="project-category">
+                                    WEB DESIGN
+                                </span>
+
+                                <span>02</span>
+                            </div>
+
+                            <h3>Landing page para Thainá Farias</h3>
+
+                            <p>
+                                Site profissional com apresentação dos
+                                serviços, informações e contato.
+                            </p>
+
+                            <div class="project-contact-links">
+                                <a
+                                    class="project-action-link project-site-link"
+                                    href="https://landing-page-thaina-farias.vercel.app/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAdGRleAWJB4NleHRuA2FlbQIxMQBwZG9mAmZkaWQWUT6IlrDHQdBNaerV3RsR7KPRNZWcmHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpxadBaqECebSQaYqsdhqX8F_EobdxLN8Vn1m5DhwE_p5D_FulywkUT5Bmo4u_aem_8GgJo144feZ0q0ugkBbXlQ"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Visitar landing page
+                                    <span aria-hidden="true">↗</span>
+                                </a>
+                                <a
+                                    class="project-action-link project-instagram-link"
+                                    href="https://www.instagram.com/foxproducoesbr?jplx=NHh0ZzQ4b25wenc2&amp;utm_source=qr"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Instagram
+                                    <span aria-hidden="true">↗</span>
+                                </a>
+                                <a
+                                    class="project-action-link project-whatsapp-link"
+                                    href="https://wa.me/5583998354850"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Pedir orçamento
+                                    <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJETO 03 -->
+
+                    <article class="project-card" data-card>
+
+                        <figure
+                            class="project-image project-media-gallery"
+                            data-media-carousel
+                            aria-label="Vídeo e foto dos bastidores de uma gravação de parto"
+                        >
+
+                            <div class="project-media-stage">
+
+                                <span class="project-media-label">
+                                    GRAVAÇÃO DE PARTO
+                                </span>
+
+                                <div
+                                    class="project-media-backdrop"
+                                    data-gallery-backdrop
+                                    aria-hidden="true"
+                                ></div>
+
+                                <video
+                                    class="project-media-slide is-active"
+                                    data-gallery-slide
+                                    aria-label="Vídeo de gravação de parto"
+                                    controls
+                                    muted
+                                    playsinline
+                                    preload="none"
+                                    poster="assets/gravacao-parto-bastidores.png"
+                                >
+                                    <source
+                                        src="assets/gravacao-parto.mp4"
+                                        type="video/mp4"
+                                    >
+                                    Seu navegador não consegue reproduzir este vídeo.
+                                </video>
+
+                                <img
+                                    class="project-media-slide"
+                                    data-gallery-slide
+                                    src="assets/gravacao-parto-bastidores.png"
+                                    alt="Profissional de vídeo com câmera e iluminação em ambiente hospitalar"
+                                    aria-hidden="true"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+
+                                <p
+                                    class="project-media-message"
+                                    data-gallery-message
+                                    aria-live="polite"
+                                    hidden
+                                ></p>
+
+                            </div>
+
+                            <div class="project-media-controls">
+
+                                <button
+                                    class="project-media-control"
+                                    type="button"
+                                    data-gallery-previous
+                                    aria-label="Mídia anterior"
+                                >
+                                    ←
+                                </button>
+
+                                <span
+                                    class="project-media-counter"
+                                    data-gallery-counter
+                                >
+                                    1 / 2
+                                </span>
+
+                                <button
+                                    class="project-media-control"
+                                    type="button"
+                                    data-gallery-next
+                                    aria-label="Próxima mídia"
+                                >
+                                    →
+                                </button>
+
+                            </div>
+
+                        </figure>
+
+                        <div class="project-info">
+
+                            <div class="project-meta">
+                                <span class="project-category">
+                                    REGISTRO DE PARTO
+                                </span>
+
+                                <span>03</span>
+                            </div>
+
+                            <h3>Gravação de parto</h3>
+
+                            <p>
+                                Um registro audiovisual sensível e discreto
+                                para guardar a chegada do bebê e a história
+                                de cada família.
+                            </p>
+
+                            <div class="project-contact-links">
+                                <a
+                                    class="project-action-link project-instagram-link"
+                                    href="https://www.instagram.com/foxproducoesbr?jplx=NHh0ZzQ4b25wenc2&amp;utm_source=qr"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Instagram
+                                    <span aria-hidden="true">↗</span>
+                                </a>
+                                <a
+                                    class="project-action-link project-whatsapp-link"
+                                    href="https://wa.me/5583998354850"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Pedir orçamento
+                                    <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJETO 04: FOTOGRAFIAS -->
+
+                    <article class="project-card photography-card" data-card>
+
+                        <figure
+                            class="project-image project-media-gallery"
+                            data-media-carousel
+                            aria-label="Galeria de fotografias e vídeos da FOX"
+                        >
+
+                            <div class="project-media-stage">
+
+                                <div
+                                    class="project-media-backdrop"
+                                    data-gallery-backdrop
+                                    aria-hidden="true"
+                                ></div>
+
+                                <img
+                                    class="project-media-slide is-active"
+                                    data-gallery-slide
+                                    src="assets/fotografia-01.png"
+                                    alt="Retrato de uma criança durante uma sessão fotográfica"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+
+                                <img
+                                    class="project-media-slide"
+                                    data-gallery-slide
+                                    src="assets/fotografia-02.png"
+                                    alt="Retrato de uma criança olhando para o lado durante uma sessão"
+                                    aria-hidden="true"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+
+                                <img
+                                    class="project-media-slide"
+                                    data-gallery-slide
+                                    src="assets/fotografia-03.png"
+                                    alt="Retrato de gestante com a imagem do ultrassom"
+                                    aria-hidden="true"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+
+                                <img
+                                    class="project-media-slide"
+                                    data-gallery-slide
+                                    src="assets/fotografia-04.png"
+                                    alt="Retrato de casal durante uma sessão de gestante"
+                                    aria-hidden="true"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+
+                                <video
+                                    class="project-media-slide"
+                                    data-gallery-slide
+                                    aria-label="Vídeo 1 da galeria de fotografias"
+                                    aria-hidden="true"
+                                    controls
+                                    muted
+                                    playsinline
+                                    preload="none"
+                                    poster="assets/fotografia-04.png"
+                                >
+                                    <source
+                                        src="assets/fotografia-video-01.mp4"
+                                        type="video/mp4"
+                                    >
+                                    Seu navegador não consegue reproduzir este vídeo.
+                                </video>
+
+                                <video
+                                    class="project-media-slide"
+                                    data-gallery-slide
+                                    aria-label="Vídeo 2 da galeria de fotografias"
+                                    aria-hidden="true"
+                                    controls
+                                    muted
+                                    playsinline
+                                    preload="none"
+                                    poster="assets/fotografia-03.png"
+                                >
+                                    <source
+                                        src="assets/fotografia-video-02.mp4"
+                                        type="video/mp4"
+                                    >
+                                    Seu navegador não consegue reproduzir este vídeo.
+                                </video>
+
+                                <p
+                                    class="project-media-message"
+                                    data-gallery-message
+                                    aria-live="polite"
+                                    hidden
+                                ></p>
+
+                            </div>
+
+                            <div class="project-media-controls">
+
+                                <button
+                                    class="project-media-control"
+                                    type="button"
+                                    data-gallery-previous
+                                    aria-label="Mídia anterior"
+                                >
+                                    ←
+                                </button>
+
+                                <span
+                                    class="project-media-counter"
+                                    data-gallery-counter
+                                >
+                                    1 / 6
+                                </span>
+
+                                <button
+                                    class="project-media-control"
+                                    type="button"
+                                    data-gallery-next
+                                    aria-label="Próxima mídia"
+                                >
+                                    →
+                                </button>
+
+                            </div>
+
+                        </figure>
+
+                        <div class="project-info">
+
+                            <div class="project-meta">
+                                <span class="project-category">
+                                    FOTOGRAFIAS
+                                </span>
+
+                                <span>04</span>
+                            </div>
+
+                            <h3>Histórias em imagens</h3>
+
+                            <p>
+                                Ensaios e vídeos para guardar momentos
+                                especiais. Os vídeos são reproduzidos
+                                até o final antes da galeria avançar.
+                            </p>
+
+                            <div class="project-contact-links">
+                                <a
+                                    class="project-action-link project-instagram-link"
+                                    href="https://www.instagram.com/foxproducoesbr?jplx=NHh0ZzQ4b25wenc2&amp;utm_source=qr"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Instagram
+                                    <span aria-hidden="true">↗</span>
+                                </a>
+                                <a
+                                    class="project-action-link project-whatsapp-link"
+                                    href="https://wa.me/5583998354850"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Pedir orçamento
+                                    <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             CONTATO
+        ======================================= -->
+
+        <section
+            class="contact-section"
+            id="contato"
+        >
+
+            <div
+                class="contact-glow"
+                aria-hidden="true"
+            ></div>
+
+            <div class="container contact-content">
+
+                <div class="contact-copy">
+
+                    <p class="eyebrow">
+                        VAMOS CONVERSAR?
+                        <span>04 — CONTATO</span>
+                    </p>
+
+                    <h2>
+                        Seu próximo projeto
+                        <span class="text-gradient">
+                            começa aqui.
+                        </span>
+                    </h2>
+
+                    <p>
+                        Conte o que você está planejando.
+                        Vamos encontrar a melhor solução para sua marca,
+                        sua empresa ou seu próximo projeto.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-actions">
+
+                    <a
+                        class="btn btn-gold magnetic-btn"
+                        href="https://wa.me/5583998354850"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span>Falar pelo WhatsApp</span>
+                        <span class="btn-arrow">↗</span>
+                    </a>
+
+                    <a
+                        class="btn btn-outline"
+                        href="https://www.instagram.com/foxproducoesbr/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Instagram da FOX
+                        <span class="btn-arrow">↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         RODAPÉ
+    =========================================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a
+                class="footer-brand"
+                href="#inicio"
+            >
+
+                <img
+                    src="assets/fox-simbolo-novo.png"
+                    alt=""
+                >
+
+                <span>
+                    FOX
+                    <small>PRODUÇÕES BR</small>
+                </span>
+
+            </a>
+
+            <span>
+                ©
+                <span id="currentYear"></span>
+                FOX Produções.
+                Todos os direitos reservados.
+            </span>
+
+            <a
+                href="#inicio"
+                class="back-to-top"
+                aria-label="Voltar ao topo"
+            >
+                VOLTAR AO TOPO ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
